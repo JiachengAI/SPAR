@@ -1,5 +1,5 @@
-# mDSAR-
-Zero-Shot SAR Image Restoration via Dual Statistical Adaptive Regularization
+# SPAR-
+SPAR: statistics-guided adaptive refinement for few-step SAR image super-resolution
 ## 预训练模型
 
 本项目采用 ImageNet 256×256 无条件扩散模型作为预训练先验。
