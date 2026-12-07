@@ -65,7 +65,7 @@ Download the checkpoint from [OpenAI Guided Diffusion (`256x256_diffusion_uncond
 
 ```text
 exp/logs/imagenet/
-
+```
 本项目实验中将输入图像统一处理为 256 × 256，并分别选取 100 幅图像进行测试。
 <img width="2880" height="1404" alt="fig1" src="https://github.com/user-attachments/assets/81edfa65-b764-4c06-b453-3323b0d69ef5" />
 图1 SPAR 整体框架及统计引导自适应精修机制。(a) 观测引导初始化、多轨迹对称去噪、步内精修与末步融合；(b) 强度和局部统计共同构造空间权重，驱动加权平滑、反投影校正及区域采样更新。
