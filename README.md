@@ -37,7 +37,7 @@ HRSID_100/
 本项目实验中将输入图像统一处理为 256 × 256，并分别选取 100 幅图像进行测试。
 <img width="2880" height="1404" alt="fig1" src="https://github.com/user-attachments/assets/81edfa65-b764-4c06-b453-3323b0d69ef5" />
 图1 SPAR 整体框架及统计引导自适应精修机制。(a) 观测引导初始化、多轨迹对称去噪、步内精修与末步融合；(b) 强度和局部统计共同构造空间权重，驱动加权平滑、反投影校正及区域采样更新。
-<img width="1040" height="417" alt="fig2" src="https://github.com/user-attachments/assets/7882ac10-6b05-4559-821a-515b35b7a4eb" />
+<img width="2976" height="1438" alt="fig1" src="https://github.com/user-attachments/assets/d8637848-a7ff-430c-a76b-424a62bdbee1" />
 图 2  强度权重、局部统计权重和融合正则化掩膜的空间分布。
 <img width="2080" height="1364" alt="fig3" src="https://github.com/user-attachments/assets/6db3af9b-4ba7-4c87-8a65-2930bd664e5b" />
 图 3  SSDD 在 2× 和 4× 下的重建对比、局部放大图与绝对误差图
