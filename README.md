@@ -72,17 +72,19 @@ exp/logs/imagenet/
 
 **Fig. 2.** Spatial distributions of the intensity weight, local-statistics weight, and fused regularization mask.
 
-<img width="2080" height="1364" alt="fig4" src="https://github.com/user-attachments/assets/9a43cc8a-2165-4569-8f86-3bdcf0672f6e" />
+<img width="3516" height="1409" alt="figures2" src="https://github.com/user-attachments/assets/b4397a4e-032a-4faa-a6f9-e55325a7d099" />
+
 
 **Fig. 3.** Reconstruction comparisons, enlarged local regions, and absolute error maps on SSDD at 2× and 4× super-resolution.
 
-<img width="4010" height="2631" alt="figures4" src="https://github.com/user-attachments/assets/4acb94ea-5da5-4102-8950-38200dacac2b" />
+<img width="4010" height="2631" alt="figures3" src="https://github.com/user-attachments/assets/b6f659e2-806e-4b77-ac55-51409c5ff97b" />
+
 
 **Fig. 4.** Reconstruction comparisons, enlarged local regions, and absolute error maps on HRSID at 2× and 4× super-resolution.
+<img width="4010" height="2631" alt="figures4" src="https://github.com/user-attachments/assets/4acb94ea-5da5-4102-8950-38200dacac2b" />
 
-<img width="2080" height="788" alt="fig5" src="https://github.com/user-attachments/assets/c888d1fb-05e0-44c5-b9a6-6e8d4f5fff17" />
 
 **Fig. 5.** Tradeoff between reconstruction fidelity, sampling budget, and runtime on SSDD at 4× super-resolution.
-
+<img width="2080" height="788" alt="fig5" src="https://github.com/user-attachments/assets/c888d1fb-05e0-44c5-b9a6-6e8d4f5fff17" />
 
 
