@@ -66,21 +66,6 @@ Download the checkpoint from [OpenAI Guided Diffusion (`256x256_diffusion_uncond
 ```text
 exp/logs/imagenet/
 ```
-本项目实验中将输入图像统一处理为 256 × 256，并分别选取 100 幅图像进行测试。
-<img width="2880" height="1404" alt="fig1" src="https://github.com/user-attachments/assets/81edfa65-b764-4c06-b453-3323b0d69ef5" />
-图1 SPAR 整体框架及统计引导自适应精修机制。(a) 观测引导初始化、多轨迹对称去噪、步内精修与末步融合；(b) 强度和局部统计共同构造空间权重，驱动加权平滑、反投影校正及区域采样更新。
-<img width="2976" height="1438" alt="fig1" src="https://github.com/user-attachments/assets/d8637848-a7ff-430c-a76b-424a62bdbee1" />
-图 2  强度权重、局部统计权重和融合正则化掩膜的空间分布。
-<img width="2080" height="1364" alt="fig3" src="https://github.com/user-attachments/assets/6db3af9b-4ba7-4c87-8a65-2930bd664e5b" />
-图 3  SSDD 在 2× 和 4× 下的重建对比、局部放大图与绝对误差图
-<img width="2080" height="1364" alt="fig4" src="https://github.com/user-attachments/assets/9a43cc8a-2165-4569-8f86-3bdcf0672f6e" />
-图 4  HRSID 在 2× 和 4× 下的重建对比、局部放大图与绝对误差图
-<img width="2080" height="788" alt="fig5" src="https://github.com/user-attachments/assets/c888d1fb-05e0-44c5-b9a6-6e8d4f5fff17" />
-图 5  SSDD 4× 任务中重建保真度、采样步数与运行时间之间的折中
-```text
-exp/logs/imagenet/
-```
-
 In our experiments, all input images are uniformly preprocessed to 256 × 256, and 100 test images are selected from each dataset for evaluation.
 
 <img width="2880" height="1404" alt="fig1" src="https://github.com/user-attachments/assets/81edfa65-b764-4c06-b453-3323b0d69ef5" />
@@ -91,7 +76,7 @@ In our experiments, all input images are uniformly preprocessed to 256 × 256, a
 
 **Fig. 2.** Spatial distributions of the intensity weight, local-statistics weight, and fused regularization mask.
 
-<img width="2080" height="1364" alt="fig3" src="https://github.com/user-attachments/assets/6db3af9b-4ba7-4c87-8a65-2930bd664e5b" />
+<img width="3516" height="1409" alt="figures2" src="https://github.com/user-attachments/assets/e65c30c1-f2a5-4d0f-8f1a-5d5ef78d9a25" />
 
 **Fig. 3.** Reconstruction comparisons, enlarged local regions, and absolute error maps on SSDD at 2× and 4× super-resolution.
 
