@@ -66,10 +66,6 @@ Download the checkpoint from [OpenAI Guided Diffusion (`256x256_diffusion_uncond
 ```text
 exp/logs/imagenet/
 ```
-In our experiments, all input images are uniformly preprocessed to 256 × 256, and 100 test images are selected from each dataset for evaluation.
-
-<img width="2880" height="1404" alt="fig1" src="https://github.com/user-attachments/assets/81edfa65-b764-4c06-b453-3323b0d69ef5" />
-
 **Fig. 1.** Overall framework of SPAR and its statistics-guided adaptive refinement mechanism. (a) Observation-guided initialization, symmetry-based multitrajectory denoising, refinement within each step, and final fusion. (b) Intensity and local statistics jointly define spatial weights for smoothing, back-projection correction, and regional sampling updates.
 
 <img width="2976" height="1438" alt="fig2" src="https://github.com/user-attachments/assets/d8637848-a7ff-430c-a76b-424a62bdbee1" />
