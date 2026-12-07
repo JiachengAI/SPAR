@@ -77,7 +77,31 @@ exp/logs/imagenet/
 图 4  HRSID 在 2× 和 4× 下的重建对比、局部放大图与绝对误差图
 <img width="2080" height="788" alt="fig5" src="https://github.com/user-attachments/assets/c888d1fb-05e0-44c5-b9a6-6e8d4f5fff17" />
 图 5  SSDD 4× 任务中重建保真度、采样步数与运行时间之间的折中
+```text
+exp/logs/imagenet/
+```
 
+In our experiments, all input images are uniformly preprocessed to 256 × 256, and 100 test images are selected from each dataset for evaluation.
+
+<img width="2880" height="1404" alt="fig1" src="https://github.com/user-attachments/assets/81edfa65-b764-4c06-b453-3323b0d69ef5" />
+
+**Fig. 1.** Overall framework of SPAR and its statistics-guided adaptive refinement mechanism. (a) Observation-guided initialization, symmetry-based multitrajectory denoising, refinement within each step, and final fusion. (b) Intensity and local statistics jointly define spatial weights for smoothing, back-projection correction, and regional sampling updates.
+
+<img width="2976" height="1438" alt="fig2" src="https://github.com/user-attachments/assets/d8637848-a7ff-430c-a76b-424a62bdbee1" />
+
+**Fig. 2.** Spatial distributions of the intensity weight, local-statistics weight, and fused regularization mask.
+
+<img width="2080" height="1364" alt="fig3" src="https://github.com/user-attachments/assets/6db3af9b-4ba7-4c87-8a65-2930bd664e5b" />
+
+**Fig. 3.** Reconstruction comparisons, enlarged local regions, and absolute error maps on SSDD at 2× and 4× super-resolution.
+
+<img width="2080" height="1364" alt="fig4" src="https://github.com/user-attachments/assets/9a43cc8a-2165-4569-8f86-3bdcf0672f6e" />
+
+**Fig. 4.** Reconstruction comparisons, enlarged local regions, and absolute error maps on HRSID at 2× and 4× super-resolution.
+
+<img width="2080" height="788" alt="fig5" src="https://github.com/user-attachments/assets/c888d1fb-05e0-44c5-b9a6-6e8d4f5fff17" />
+
+**Fig. 5.** Tradeoff between reconstruction fidelity, sampling budget, and runtime on SSDD at 4× super-resolution.
 
 
 
