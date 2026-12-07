@@ -23,12 +23,12 @@ Pretrained denoising diffusion probabilistic models (DDPMs) enable zero-shot ima
 
 Evaluated on 100 test images each from **SSDD** and **HRSID** under $2\times$ and $4\times$ bicubic downsampling ($\sigma_y = 0$) with the default configuration ($N=12$ batched denoiser calls, $K=4$ trajectories per call):
 
-| Dataset | Scale | PSNR (dB) ↑ | SSIM ↑ | ROI-PSNR (dB) ↑ | ENL | EPI ↑ | $\Delta$TCR ↓ |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **SSDD** | $2\times$ | 32.05 | **0.892** | 21.47 | 4.68 | **0.928** | **0.415** |
-| **SSDD** | $4\times$ | **27.73** | **0.724** | **16.61** | 6.43 | **0.770** | **1.331** |
-| **HRSID** | $2\times$ | **34.91** | **0.918** | **23.48** | 25.67 | **0.943** | **0.415** |
-| **HRSID** | $4\times$ | **31.21** | **0.799** | **18.32** | 41.64 | **0.805** | 1.423 |
+| Dataset | Scale | PSNR (dB) ↑ | SSIM ↑ | ROI-PSNR (dB) ↑ | ENL | EPI ↑ | 
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **SSDD** | $2\times$ | 32.05 | **0.892** | 21.47 | 4.68 | **0.928** | 
+| **SSDD** | $4\times$ | **27.73** | **0.724** | **16.61** | 6.43 | **0.770** | 
+| **HRSID** | $2\times$ | **34.91** | **0.918** | **23.48** | 25.67 | **0.943** |
+| **HRSID** | $4\times$ | **31.21** | **0.799** | **18.32** | 41.64 | **0.805** | 
 
 *(Bold indicates the best score among all compared methods in the paper; ENL is interpreted jointly with fidelity and edge metrics.)*
 
