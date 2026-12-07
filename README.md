@@ -72,11 +72,11 @@ exp/logs/imagenet/
 
 **Fig. 2.** Spatial distributions of the intensity weight, local-statistics weight, and fused regularization mask.
 
-<img width="3516" height="1409" alt="figures2" src="https://github.com/user-attachments/assets/e65c30c1-f2a5-4d0f-8f1a-5d5ef78d9a25" />
+<img width="2080" height="1364" alt="fig4" src="https://github.com/user-attachments/assets/9a43cc8a-2165-4569-8f86-3bdcf0672f6e" />
 
 **Fig. 3.** Reconstruction comparisons, enlarged local regions, and absolute error maps on SSDD at 2× and 4× super-resolution.
 
-<img width="2080" height="1364" alt="fig4" src="https://github.com/user-attachments/assets/9a43cc8a-2165-4569-8f86-3bdcf0672f6e" />
+<img width="4010" height="2631" alt="figures4" src="https://github.com/user-attachments/assets/4acb94ea-5da5-4102-8950-38200dacac2b" />
 
 **Fig. 4.** Reconstruction comparisons, enlarged local regions, and absolute error maps on HRSID at 2× and 4× super-resolution.
 
